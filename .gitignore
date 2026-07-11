@@ -1,0 +1,22 @@
+@"
+build/
+*.o
+*.obj
+*.out
+matching_bench
+core_bench
+test_matching
+gateway_server
+tcp_client
+.vscode/
+.vs/
+*.swp
+*.swo
+.idea/
+.DS_Store
+Thumbs.db
+*.lnk
+*.log
+compile_commands.json
+.cache/
+"@ | Out-File -Encoding utf8 .gitignore
